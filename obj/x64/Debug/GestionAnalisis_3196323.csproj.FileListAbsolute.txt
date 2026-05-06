@@ -1,0 +1,7 @@
+C:\Users\nesto\Desktop\DSA 3°\Prof. Arcides\Modulo 1\Practica 4\guía-4.0\GestionAnalisis_3196323\bin\Debug\GestionAnalisis_3196323.exe.config
+C:\Users\nesto\Desktop\DSA 3°\Prof. Arcides\Modulo 1\Practica 4\guía-4.0\GestionAnalisis_3196323\bin\Debug\GestionAnalisis_3196323.exe
+C:\Users\nesto\Desktop\DSA 3°\Prof. Arcides\Modulo 1\Practica 4\guía-4.0\GestionAnalisis_3196323\bin\Debug\GestionAnalisis_3196323.pdb
+C:\Users\nesto\Desktop\DSA 3°\Prof. Arcides\Modulo 1\Practica 4\guía-4.0\GestionAnalisis_3196323\obj\x64\Debug\GestionAnalisis_3196323.csproj.AssemblyReference.cache
+C:\Users\nesto\Desktop\DSA 3°\Prof. Arcides\Modulo 1\Practica 4\guía-4.0\GestionAnalisis_3196323\obj\x64\Debug\GestionAnalisis_3196323.csproj.CoreCompileInputs.cache
+C:\Users\nesto\Desktop\DSA 3°\Prof. Arcides\Modulo 1\Practica 4\guía-4.0\GestionAnalisis_3196323\obj\x64\Debug\GestionAnalisis_3196323.exe
+C:\Users\nesto\Desktop\DSA 3°\Prof. Arcides\Modulo 1\Practica 4\guía-4.0\GestionAnalisis_3196323\obj\x64\Debug\GestionAnalisis_3196323.pdb
